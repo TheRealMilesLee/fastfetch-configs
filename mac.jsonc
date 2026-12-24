@@ -65,8 +65,7 @@
     {
       "type": "wm",
       "key": "├╴ WM       │",
-      "keyColor": "green",
-      "format": "Rectangle 0.93"
+      "keyColor": "green"
     },
     {
       "type": "packages",
